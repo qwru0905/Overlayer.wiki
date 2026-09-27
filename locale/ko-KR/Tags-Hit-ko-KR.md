@@ -17,7 +17,10 @@
 | 너무 빠름!! | `OTE` | `CTE` | `STE` | `NTE` | `LTE` |
 | 빠름! | `OVE` | `CVE` | `SVE` | `NVE` | `LVE` |
 | 빠름 | `OEP` | `CEP` | `SEP` | `NEP` | `LEP` |
-| 정확 | `OP` | `CP` | `SP` | `NP` | `LP` |
+| 정확 마이너스 | `OPM` | `CPM` | `SPM` | `NPM` | `LPM` |
+| X 정확 | `OXP` | `CXP` | `SXP` | `NXP` | `LXP` |
+| 정확 플러스 | `OPL` | `CPP` | `SPP` | `NPP` | `LPP` |
+| 정확 (마이너스+X+플러스 합계) | `OPP` | `CP` | `SP` | `NP` | `LP` |
 | 느림 | `OLP` | `CLP` | `SLP` | `NLP` | `LLP` |
 | 느림! | `OVL` | `CVL` | `SVL` | `NVL` | `LVL` |
 | 느림!! | `OTL` | `CTL` | `STL` | `NTL` | `LTL` |
@@ -26,6 +29,9 @@
 | 빠름 + 느림 | `OELP` | `CELP` | `SELP` | `NELP` | `LELP` |
 | 빠름! + 느림! | `OV` | `CV` | `SV` | `NV` | `LV` |
 | 너무 빠름!! + 너무 느림!! | `OT` | `CT` | `ST` | `NT` | `LT` |
+
+> [!IMPORTANT]
+> ADOFAI release 150부터 게임이 기존의 단일 "정확(Perfect)" 판정을 세 단계로 세분화했습니다: **정확 마이너스**(정확 구간의 이른 쪽), **X 정확**(정중앙, 모든 난이도에서 고정된 약 16.7ms 구간), **정확 플러스**(정확 구간의 늦은 쪽). `OP`는 **Auto를 포함한 공식 정확** 판정(`OPP + OA`)이며, `OPP`/`CP`/`SP`/`NP`/`LP`는 각각 해당 난이도의 마이너스/X/플러스 태그를 합산한 값으로, 분할 이전에 작성된 스크립트와의 호환을 위해 남아 있습니다.
 
 > ~~OTL은 제가 가장 좋아하는 태그입니다. 좌절하는 이모티콘이 떠오르니까...~~
 

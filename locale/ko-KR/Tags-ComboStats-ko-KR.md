@@ -27,11 +27,11 @@
 | `MarginCombo(HitMargin)` | **현재 난이도**에서 지정한 판정의 현재 콤보 |
 
 ```
-{MarginCombo:Perfect}
+{MarginCombo:XPerfect}
 ```
 
 > [!NOTE]
-> margin 파라미터는 `Perfect`, `EarlyPerfect`, `LatePerfect` 등의 **유효한 `HitMargin` 이름**이어야 합니다.
+> margin 파라미터는 `XPerfect`, `EarlyPerfect`, `LatePerfect` 등의 **유효한 `HitMargin` 이름**이어야 합니다. ADOFAI release 150부터 기존의 단일 `Perfect` 이름은 더 이상 존재하지 않으며, `PerfectMinus`/`XPerfect`/`PerfectPlus`로 분할되었습니다 ([히트](Tags-Hit-ko-KR) 참고).
 
 ## MarginCombos
 
@@ -47,7 +47,7 @@
 여러 판정은 `|` 로 구분합니다.
 
 ```
-{MarginCombos:Perfect|LatePerfect}
+{MarginCombos:PerfectMinus|XPerfect|PerfectPlus|LatePerfect}
 ```
 
 > [!TIP]
@@ -65,7 +65,7 @@
 | `MarginMaxCombo(HitMargin)` | **현재 난이도**에서 지정한 판정의 최대 콤보 |
 
 ```
-{MarginMaxCombo:Perfect}
+{MarginMaxCombo:XPerfect}
 ```
 
 > [!NOTE]
@@ -83,7 +83,7 @@
 | `MarginMaxCombos(string)` | **현재 난이도**에서 여러 판정의 최대 콤보 |
 
 ```
-{MarginMaxCombos:Perfect|LatePerfect}
+{MarginMaxCombos:PerfectMinus|XPerfect|PerfectPlus|LatePerfect}
 ```
 
 > [!TIP]

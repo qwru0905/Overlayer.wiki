@@ -27,11 +27,11 @@ These tags return the **current combo for a specific hit margin**.
 | `MarginCombo(HitMargin)` | Current combo for the specified hit margin on the **current difficulty** |
 
 ```
-{MarginCombo:Perfect}
+{MarginCombo:XPerfect}
 ```
 
 > [!NOTE]
-> The margin parameter must be a valid `HitMargin` name such as `Perfect`, `EarlyPerfect`, `LatePerfect`, etc.
+> The margin parameter must be a valid `HitMargin` name such as `XPerfect`, `EarlyPerfect`, `LatePerfect`, etc. Since ADOFAI release 150, the old single `Perfect` margin no longer exists as a name — it's split into `PerfectMinus`, `XPerfect`, and `PerfectPlus` (see [Hit](Tags-Hit)).
 
 ## MarginCombos
 
@@ -47,7 +47,7 @@ These tags count combos that include **multiple allowed hit margins**.
 Margins are separated using `|`.
 
 ```
-{MarginCombos:Perfect|LatePerfect}
+{MarginCombos:PerfectMinus|XPerfect|PerfectPlus|LatePerfect}
 ```
 
 > [!TIP]
@@ -65,7 +65,7 @@ These tags return the **maximum combo achieved for a single hit margin**.
 | `MarginMaxCombo(HitMargin)` | Maximum combo for the specified margin on the **current difficulty** |
 
 ```
-{MarginMaxCombo:Perfect}
+{MarginMaxCombo:XPerfect}
 ```
 
 > [!NOTE]
@@ -83,7 +83,7 @@ These tags return the **maximum combo achieved for multiple margins**.
 | `MarginMaxCombos(string)` | Maximum combo for multiple margins on the **current difficulty** |
 
 ```
-{MarginMaxCombos:Perfect|LatePerfect}
+{MarginMaxCombos:PerfectMinus|XPerfect|PerfectPlus|LatePerfect}
 ```
 
 > [!TIP]

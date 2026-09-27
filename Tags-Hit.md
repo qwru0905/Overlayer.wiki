@@ -17,7 +17,10 @@
 | Too Early | `OTE` | `CTE` | `STE` | `NTE` | `LTE` |
 | Very Early | `OVE` | `CVE` | `SVE` | `NVE` | `LVE` |
 | Early Perfect | `OEP` | `CEP` | `SEP` | `NEP` | `LEP` |
-| Perfect | `OP` | `CP` | `SP` | `NP` | `LP` |
+| Perfect Minus | `OPM` | `CPM` | `SPM` | `NPM` | `LPM` |
+| X Perfect | `OXP` | `CXP` | `SXP` | `NXP` | `LXP` |
+| Perfect Plus | `OPL` | `CPP` | `SPP` | `NPP` | `LPP` |
+| Perfect (Minus + X + Plus) | `OPP` | `CP` | `SP` | `NP` | `LP` |
 | Late Perfect | `OLP` | `CLP` | `SLP` | `NLP` | `LLP` |
 | Very Late | `OVL` | `CVL` | `SVL` | `NVL` | `LVL` |
 | Too Late | `OTL` | `CTL` | `STL` | `NTL` | `LTL` |
@@ -26,6 +29,9 @@
 | Early Perfect + Late Perfect | `OELP` | `CELP` | `SELP` | `NELP` | `LELP` |
 | Very Early + Very Late | `OV` | `CV` | `SV` | `NV` | `LV` |
 | Too Early + Too Late | `OT` | `CT` | `ST` | `NT` | `LT` |
+
+> [!IMPORTANT]
+> Since ADOFAI release 150, the game splits the single old "Perfect" judgment into three finer tiers: **Perfect Minus** (early side of the perfect window), **X Perfect** (dead center, a fixed ~16.7ms window at every difficulty), and **Perfect Plus** (late side). `OP` is **Official Perfect including Auto** (`OPP + OA`); `OPP`/`CP`/`SP`/`NP`/`LP` are each the sum of their difficulty's Minus/X/Plus tags and exist for backward compatibility with scripts written before the split.
 
 > ~~OTL is my favorite tag. In Korea, it’s used as an emoticon representing someone in despair.~~
 
