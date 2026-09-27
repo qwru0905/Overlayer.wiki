@@ -49,10 +49,13 @@
 
 | 태그 | 설명 |
 | ---------------------- | --------------------- |
-| `LHitRaw(int, string)` | enum 값 느슨 판정 문자열 |
-| `NHitRaw(int, string)` | enum 값 보통 판정 문자열 |
-| `SHitRaw(int, string)` | enum 값 엄격 판정 문자열 |
-| `CHitRaw(int, string)` | enum 값 현재 판정 문자열 |
+| `LHitRaw` | enum 값 느슨 판정 문자열 |
+| `NHitRaw` | enum 값 보통 판정 문자열 |
+| `SHitRaw` | enum 값 엄격 판정 문자열 |
+| `CHitRaw` | enum 값 현재 판정 문자열 |
+
+> [!NOTE]
+> `LHit`/`NHit`/`SHit`/`CHit`와 달리 Raw 태그는 **인자를 받지 않습니다**. 현지화나 문자열 자르기 없이 `HitMargin` enum 값을 그대로 반환합니다.
 
 ## 난이도 태그
 

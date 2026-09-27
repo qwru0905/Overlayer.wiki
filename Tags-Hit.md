@@ -49,10 +49,13 @@ These tags provide the textual representation of each hit margin in Overlayer an
 
 | Tag | Description |
 |-----|-------------|
-| `LHitRaw(int, string)` | Lenient hit margin as the enum value string |
-| `NHitRaw(int, string)` | Normal hit margin as the enum value string |
-| `SHitRaw(int, string)` | Strict hit margin as the enum value string |
-| `CHitRaw(int, string)` | Current hit margin as the enum value string |
+| `LHitRaw` | Lenient hit margin as the enum value string |
+| `NHitRaw` | Normal hit margin as the enum value string |
+| `SHitRaw` | Strict hit margin as the enum value string |
+| `CHitRaw` | Current hit margin as the enum value string |
+
+> [!NOTE]
+> Unlike `LHit`/`NHit`/`SHit`/`CHit`, the raw variants take **no arguments** — they return the bare `HitMargin` enum value directly, with no localization or trimming applied.
 
 ## Difficulty Tags
 

@@ -14,3 +14,5 @@ The **BPM** tags provide information about the current tempo and keypress rate:
 | `TileBpmWithoutPitch` | BPM of the current tile excluding pitch modifiers |
 | `CurBpmWithoutPitch` | Actual BPM calculated from tile timing without pitch modifiers |
 | `RecKPSWithoutPitch` | Recommended key presses per second based on BPM without pitch modifiers |
+| `MaxTileBpm` | The highest BPM in the level |
+| `Beat` | Number of beats in the current tile (`TileBpm / CurBpm`) |
